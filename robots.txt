@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://s10on20s99-cpu.github.io/sitemap.xml
